@@ -618,6 +618,88 @@ body.inflow .mcta{display:none}
 .xb:active{transform:translateY(1px);filter:brightness(.97);box-shadow:0 1px 3px rgba(0,0,0,.35),0 1px 1px rgba(0,0,0,.25),inset 0 2px 4px rgba(0,0,0,.18),var(--lo);transition-duration:.06s}
 .xb:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
 .pacts-back{margin-top:14px}
+/* v3.9 OTG Crypto flow (all 7 real OTG crypto options + QR/address + confirming) */
+.cr-bar{width:100%;max-width:620px;margin:16px auto 0;padding:12px 16px;border-radius:14px;background:rgba(28,16,11,.84);border:1px solid rgba(255,156,102,.22);display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;backdrop-filter:blur(10px)}
+.cr-bar-l{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:rgba(255,255,255,.82)}
+.cr-bar-l b{color:#fff;font-weight:700}
+.cr-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(74,222,128,.14);color:#86efac;border:1px solid rgba(74,222,128,.28)}
+.cr-bar-r{font-size:20px;font-weight:800;color:#fff;letter-spacing:-.02em;white-space:nowrap}
+.cr-grid{width:100%;max-width:620px;margin:14px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cropt{appearance:none;-webkit-appearance:none;width:100%;padding:13px 14px;border-radius:14px;background:linear-gradient(180deg,rgba(44,25,17,.94) 0%,rgba(26,14,10,.96) 100%);border:1px solid rgba(255,156,102,.22);box-shadow:0 4px 14px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.08);display:flex;align-items:center;gap:12px;text-align:left;color:#fff;font:inherit;cursor:pointer;transition:transform .16s var(--ease),border-color .16s,box-shadow .16s,background .16s;-webkit-tap-highlight-color:transparent}
+.cropt:hover{transform:translateY(-2px);border-color:rgba(255,112,51,.72);box-shadow:0 8px 20px rgba(0,0,0,.42),0 0 0 1px rgba(255,112,51,.25),inset 0 1px 0 rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(58,31,20,.96) 0%,rgba(32,17,11,.98) 100%)}
+.cropt:active{transform:translateY(0)}
+.cropt:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+.cropt-ic{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden}
+.cropt-ic img{width:26px;height:26px;object-fit:contain;display:block}
+.cropt-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.cropt-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cropt-name{font-size:15px;font-weight:800;color:#fff;line-height:1.2}
+.cropt-tag{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 6px;border-radius:6px;background:rgba(255,90,19,.2);color:#ffb088;border:1px solid rgba(255,112,51,.35)}
+.cropt-sub{font-size:12px;color:rgba(255,255,255,.64);line-height:1.25}
+.cropt-arr{color:rgba(255,255,255,.45);flex:none;transition:transform .16s,color .16s}
+.cropt:hover .cropt-arr{color:var(--peach);transform:translateX(2px)}
+/* Step 5: Crypto Pay (QR + Address + Amount + Guide) */
+.cr-card{width:100%;max-width:680px;margin:16px auto 0;padding:20px;border-radius:18px;background:linear-gradient(180deg,rgba(36,20,14,.94) 0%,rgba(22,12,9,.96) 100%);border:1px solid rgba(255,156,102,.24);box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);text-align:left;backdrop-filter:blur(12px)}
+.cr-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.cr-who{display:flex;align-items:center;gap:11px}
+.cr-who .cropt-ic{width:38px;height:38px}
+.cr-who-name{font-size:17px;font-weight:800;color:#fff;line-height:1.15}
+.cr-who-net{font-size:12px;font-weight:600;color:#ffb088;margin-top:2px}
+.cr-timer{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;background:rgba(255,90,19,.14);border:1px solid rgba(255,112,51,.35);font-size:13px;font-weight:700;color:#ffd0b8;font-variant-numeric:tabular-nums}
+.cr-body{display:grid;grid-template-columns:180px minmax(0,1fr);gap:18px;margin-top:16px;align-items:start}
+.cr-qr-col{display:flex;flex-direction:column;align-items:center;gap:8px}
+.cr-qr-box{width:176px;height:176px;padding:10px;border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.cr-qr-box svg{width:100%;height:100%;display:block}
+.cr-qr-cap{font-size:12px;color:rgba(255,255,255,.65);text-align:center}
+.cr-fields{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cr-field{padding:11px 13px;border-radius:12px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.11)}
+.cr-flbl{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.58);margin-bottom:5px}
+.cr-fusd{font-size:12px;font-weight:600;text-transform:none;letter-spacing:0;color:#86efac}
+.cr-frow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cr-val{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:16px;font-weight:700;color:#fff;word-break:break-all;line-height:1.35}
+.cr-val.addr{font-size:13px;color:rgba(255,255,255,.92)}
+.cr-copy{appearance:none;-webkit-appearance:none;flex:none;padding:6px 11px;border-radius:8px;background:rgba(255,90,19,.2);border:1px solid rgba(255,112,51,.45);color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:background .15s,border-color .15s}
+.cr-copy:hover{background:rgba(255,90,19,.35);border-color:rgba(255,140,80,.75)}
+.cr-copy.ok{background:rgba(34,197,94,.22);border-color:rgba(74,222,128,.6);color:#bbf7d0}
+.cr-legacy{appearance:none;background:none;border:0;padding:0;margin-top:6px;color:#ffb088;font:inherit;font-size:12px;font-weight:600;text-decoration:underline;cursor:pointer;text-align:left}
+.cr-legacy:hover{color:#fff}
+.cr-guide{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.cr-guide h4{margin:0 0 8px;font-size:13px;font-weight:800;color:#fff}
+.cr-guide ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:rgba(255,255,255,.78);line-height:1.4}
+.cr-note{margin-top:14px;padding:11px 13px;border-radius:12px;background:rgba(245,158,11,.11);border:1px solid rgba(251,191,36,.32);display:flex;align-items:flex-start;gap:9px;font-size:12.5px;line-height:1.42;color:#fde68a}
+.cr-note svg{flex:none;margin-top:1px;color:#fbbf24}
+.cr-ack{margin-top:12px;display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);cursor:pointer;font-size:13px;line-height:1.38;color:rgba(255,255,255,.88)}
+.cr-ack input{width:18px;height:18px;margin:1px 0 0;accent-color:#ff5a13;flex:none;cursor:pointer}
+.cr-ack.err{border-color:#f87171;background:rgba(239,68,68,.12)}
+/* Step 6: Crypto Waiting / Confirming */
+.cr-wait{width:100%;max-width:560px;margin:16px auto 0;padding:24px 22px;border-radius:18px;background:linear-gradient(180deg,rgba(36,20,14,.94) 0%,rgba(22,12,9,.96) 100%);border:1px solid rgba(255,156,102,.24);box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);text-align:center;backdrop-filter:blur(12px)}
+.cr-spin{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:rgba(255,90,19,.15);border:2px solid rgba(255,112,51,.35);display:flex;align-items:center;justify-content:center;position:relative}
+.cr-spin::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:#ff7033;border-right-color:#ff7033;animation:crrot 1.1s linear infinite}
+.cr-spin.done{background:rgba(34,197,94,.18);border-color:rgba(74,222,128,.55)}
+.cr-spin.done::after{display:none}
+@keyframes crrot{to{transform:rotate(360deg)}}
+.cr-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;text-align:left}
+.cr-steps li{display:flex;align-items:center;gap:11px;padding:10px 13px;border-radius:12px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.08);font-size:13.5px;color:rgba(255,255,255,.65)}
+.cr-steps li.done{color:#fff;border-color:rgba(74,222,128,.3);background:rgba(34,197,94,.08)}
+.cr-steps li.act{color:#fff;border-color:rgba(255,112,51,.45);background:rgba(255,90,19,.1)}
+.cr-dot{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex:none;background:rgba(255,255,255,.1);color:rgba(255,255,255,.6)}
+.cr-steps li.done .cr-dot{background:#22c55e;color:#052e16}
+.cr-steps li.act .cr-dot{background:#ff5a13;color:#fff}
+.cr-wsum{margin-top:16px;padding:10px 13px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px;color:rgba(255,255,255,.72)}
+.cr-wsum b{color:#fff}
+.cr-whelp{margin-top:14px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;font-size:13px}
+@media (max-width:640px){
+  .cr-grid{grid-template-columns:1fr;gap:9px}
+  .cr-bar{padding:11px 13px}
+  .cr-bar-r{font-size:18px}
+  .cr-card{padding:15px}
+  .cr-body{grid-template-columns:1fr;gap:14px}
+  .cr-qr-box{width:160px;height:160px}
+  .cr-val{font-size:14.5px}
+  .cr-val.addr{font-size:12px}
+  .cr-wait{padding:18px 15px}
+}
+
 /* v3.8 step 3 summary: hide Username/Email labels when no value was entered */
 .sdet span:has(> b:empty){display:none}
 
@@ -1122,6 +1204,99 @@ footer ul{list-style:none}
       </div>
       <div class="pacts pacts-back"><button type="button" class="lnk back" data-back="details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back</button></div>
     </div>
+    <div class="pstep" data-ps="4" hidden>
+      <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
+      <h2 id="psH4" tabindex="-1">Pay with crypto</h2>
+      <p class="psub">Choose your preferred crypto coin or exchange below. Your 10% off is applied.</p>
+      <div class="cr-bar">
+        <div class="cr-bar-l"><b id="crPlan">6 months</b><span id="crDays">180 days</span><span class="cr-pill">10% off applied</span></div>
+        <div class="cr-bar-r" id="crUsd">$80.99</div>
+      </div>
+      <div class="cr-grid" id="cryptoGrid" role="group" aria-label="Choose a crypto payment option"></div>
+      <div class="pacts pacts-back"><button type="button" class="lnk back" data-back="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back to payment methods</button></div>
+    </div>
+    <div class="pstep" data-ps="5" hidden>
+      <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
+      <h2 id="psH5" tabindex="-1">Send your crypto payment</h2>
+      <p class="psub">Scan the QR code or copy the one-time address below to complete your order.</p>
+      <div class="cr-card">
+        <div class="cr-head">
+          <div class="cr-who">
+            <span class="cropt-ic"><img id="crPayIcon" src="img/pay/btc.png" alt=""></span>
+            <div>
+              <div class="cr-who-name" id="crPayName">BTC</div>
+              <div class="cr-who-net" id="crPayNet">Bitcoin · Segwit network</div>
+            </div>
+          </div>
+          <div class="cr-timer" aria-live="polite"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Time left <b id="crCountdown">29:59</b></span></div>
+        </div>
+        <div class="cr-body">
+          <div class="cr-qr-col">
+            <div class="cr-qr-box" id="crQrBox" aria-label="Payment QR code"></div>
+            <span class="cr-qr-cap" id="crQrCap">Scan with your wallet</span>
+          </div>
+          <div class="cr-fields">
+            <div class="cr-field">
+              <div class="cr-flbl"><span>Amount to be sent</span><span class="cr-fusd" id="crPayUsd">≈ $80.99 USD (10% off)</span></div>
+              <div class="cr-frow">
+                <span class="cr-val" id="crPayAmt">0.00084365 BTC</span>
+                <button type="button" class="cr-copy" id="crCopyAmt">Copy</button>
+              </div>
+            </div>
+            <div class="cr-field">
+              <div class="cr-flbl"><span id="crAddrLbl">Segwit Wallet Address</span></div>
+              <div class="cr-frow">
+                <span class="cr-val addr" id="crPayAddr">bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a</span>
+                <button type="button" class="cr-copy" id="crCopyAddr">Copy</button>
+              </div>
+              <button type="button" class="cr-legacy" id="crToggleLegacy">Current wallet not supported? Switch to Legacy address</button>
+            </div>
+          </div>
+        </div>
+        <div class="cr-guide" id="crGuideBox" hidden>
+          <h4 id="crGuideTitle">How to pay with Bitget</h4>
+          <ol id="crGuideSteps"></ol>
+        </div>
+        <div class="cr-note" id="crNoteBox">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span id="crNoteText">Send the exact BTC amount shown. Any exchange or wallet withdrawal fee must be added on top so your subscription activates automatically.</span>
+        </div>
+        <label class="cr-ack" id="crAckWrap">
+          <input type="checkbox" id="crAck" checked>
+          <span>Acknowledge and confirm crypto is on the way. I understand this address is one-time only and cannot be reused.</span>
+        </label>
+        <p class="msg" id="crPayMsg" role="alert"></p>
+      </div>
+      <div class="pacts">
+        <button type="button" class="lnk back" data-back="crypto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Change crypto option</button>
+        <button type="button" class="btn btn-p btn-lg" id="crSentBtn">I&#8217;ve Sent the Payment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="pstep" data-ps="6" hidden>
+      <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
+      <h2 id="psH6" tabindex="-1">We are waiting for your transfer</h2>
+      <p class="psub">Your payment is being processed. Please wait while we confirm the transaction on the network.</p>
+      <div class="cr-wait">
+        <div class="cr-spin" id="crSpin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff7033" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <ul class="cr-steps" id="crWaitSteps">
+          <li class="done" id="crSt1"><span class="cr-dot">✓</span><span>Transfer marked as sent</span></li>
+          <li class="act" id="crSt2"><span class="cr-dot">2</span><span id="crSt2Txt">Detecting transfer on the Bitcoin network…</span></li>
+          <li id="crSt3"><span class="cr-dot">3</span><span>Activating your On The Go subscription</span></li>
+        </ul>
+        <div class="cr-wsum">
+          <span>Method: <b id="crWaitMethod">BTC</b></span>
+          <span>Amount: <b id="crWaitAmt">0.00084365 BTC</b></span>
+          <span>Plan: <b id="crWaitPlan">6 months</b></span>
+        </div>
+        <div class="pacts" style="justify-content:center;margin-top:18px">
+          <button type="button" class="btn btn-p btn-lg" id="crCheckBtn">Check Payment Status <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="cr-whelp">
+          <button type="button" class="lnk back" data-back="crypto-pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back to payment details</button>
+          <a class="lnk" href="https://onthego.cc/" target="_blank" rel="noopener">Need help? Live Chat 24/7</a>
+        </div>
+      </div>
+    </div>
   </section>
   <section class="flow ps td pane off" id="paneT" aria-labelledby="tdH" aria-hidden="true">
     <ol class="stp tstps" aria-label="Free trial progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><span class="sn">Step 1</span>Verify number</span></li><li class="c" aria-current="step"><span class="k">2</span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class=""><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Start watching</span></li></ol>
@@ -1380,7 +1555,7 @@ footer ul{list-style:none}
   // ===== v3.2 signup flow demo: phone > Turnstile > 4-digit code > email > inbox. No network calls except Cloudflare's Turnstile test widget. =====
   var TS_SITEKEY='1x00000000000000000000AA'; // Cloudflare public TEST key (always passes). Swap for CR's real sitekey in production.
   var $=function(id){return document.getElementById(id);};
-  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD')};
+  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#crypto':$('paneP'),'#crypto-pay':$('paneP'),'#crypto-wait':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD')};
   var fast=$('fast'),cc=$('cc'),ph=$('phone'),fld=$('fld'),msg=$('fastMsg'),tsrA=$('tsrA'),
       boxes=[].slice.call(document.querySelectorAll('#boxes input')),bw=$('boxes'),vb=$('verify'),oerr=$('oerr'),rs=$('rs'),
       em=$('email'),efld=$('efld'),hint=$('mailHint'),mmsg=$('mailMsg'),consent=$('consent'),mailf=$('mailf'),
@@ -1418,10 +1593,10 @@ footer ul{list-style:none}
     var later=function(f){setTimeout(f,rm?0:420);};
     if(h==='#verify'){clearBoxes();startCd();later(function(){boxes[0].focus({preventScroll:true});});}
     else if(h==='#choose'){later(function(){$('splitH').focus({preventScroll:true});});}
-    else if(h==='#pick'||h==='#details'||h==='#pay'){var sn=h==='#pick'?1:h==='#details'?2:3;
+    else if(h==='#pick'||h==='#details'||h==='#pay'||h==='#crypto'||h==='#crypto-pay'||h==='#crypto-wait'){var sn=h==='#pick'?1:h==='#details'?2:h==='#pay'?3:h==='#crypto'?4:h==='#crypto-pay'?5:6;if(typeof clearCryptoTimers==='function')clearCryptoTimers();
       [].forEach.call(document.querySelectorAll('#paneP .pstep'),function(s){s.hidden=(+s.getAttribute('data-ps')!==sn);});
       if(sn===2){$('pPhone').value=fullPhone;}
-      if(sn===3)fillSummary();
+      if(sn===3)fillSummary();if(sn===4)fillCryptoList();if(sn===5)fillCryptoPay();if(sn===6)startCryptoWait();
       later(function(){$('psH'+sn).focus({preventScroll:true});});}
     else if(h==='#tdetails'){$('tPhone').value=fullPhone;later(function(){$('tdH').focus({preventScroll:true});});}
     else if(h==='#watch'){$('paneW').classList.toggle('trial',watchFrom==='trial');fillWatch();later(function(){$('watchH').focus({preventScroll:true});});}
@@ -1459,7 +1634,146 @@ footer ul{list-style:none}
   // Pay button: preview link to /register. PRODUCTION: create the paid account, apply the real 10% coupon, then show #watch after payment succeeds.
   // v3.7: the 4 express buttons (Apple Pay, Google Pay, Cash App Pay, Crypto) continue to "You're in, start watching" in the preview.
   // PRODUCTION: each button starts its real payment; show #watch only after the payment succeeds.
-  [].forEach.call(document.querySelectorAll('.xb'),function(b){b.addEventListener('click',function(){watchFrom='paid';paidWith=b.getAttribute('aria-label').replace('Pay with crypto','crypto');show('#watch',true);});});
+  
+  // --- v3.9 OTG Crypto flow (7 real OTG options from live onthego.cc /pay) ---
+  var CRYPTO_OPTS=[
+    {id:'btc',label:'BTC',sub:'Bitcoin · Direct wallet',tag:'Direct',icon:'img/pay/btc.png',coin:'BTC',net:'Bitcoin · Segwit network',netShort:'Bitcoin',isExchange:false,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'usdt',label:'USDT (Polygon)',sub:'Polygon network · Stablecoin',tag:'Direct',icon:'img/pay/usdt.png',coin:'USDT',net:'Polygon network · USDT only',netShort:'Polygon',isExchange:false,segwit:'0x71C9e4F2A8b6D3E1059c2B4f8A3d6E91C0b4F2a7',legacy:''},
+    {id:'bitget',label:'Bitget',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/bitget.png',coin:'BTC',net:'Bitcoin · Segwit via Bitget',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'cryptocom',label:'Crypto.com',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/cryptocom.png',coin:'BTC',net:'Bitcoin · Segwit via Crypto.com',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'binance',label:'Binance',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/binance.png',coin:'BTC',net:'Bitcoin · Segwit via Binance',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'bitbuy',label:'BITBUY',sub:'Canada · Send BTC',tag:'',icon:'img/pay/bitbuy.png',coin:'BTC',net:'Bitcoin · Segwit via BITBUY',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'coinsmart',label:'Coin Smart',sub:'Canada · Send BTC',tag:'',icon:'img/pay/coinsmart.png',coin:'BTC',net:'Bitcoin · Segwit via Coin Smart',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'}
+  ];
+  var selCrypto=CRYPTO_OPTS[0],useLegacy=false,crTimer=null,crWaitT1=null,crWaitT2=null;
+  function clearCryptoTimers(){clearInterval(crTimer);clearTimeout(crWaitT1);clearTimeout(crWaitT2);}
+  function getPlanInfo(){var r=selPlan||document.querySelector('.pc input:checked');return {name:r.getAttribute('data-name'),days:r.getAttribute('data-days'),price:+r.getAttribute('data-price'),nw:+r.getAttribute('data-new')};}
+  function cryptoAmtStr(opt,usd){if(opt.coin==='USDT')return usd.toFixed(2)+' USDT';return (usd/96000).toFixed(8)+' BTC';}
+  function makeQrSvg(seed){
+    var n=25,h=2166136261;
+    for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619);}
+    function finder(r,c){return (r<7&&c<7)||(r<7&&c>=n-7)||(r>=n-7&&c<7);}
+    function finderOn(r,c){
+      var lr=r<7?r:r-(n-7),lc=c<7?c:c-(n-7);
+      return lr===0||lr===6||lc===0||lc===6||(lr>=2&&lr<=4&&lc>=2&&lc<=4);
+    }
+    var rects=[];
+    for(var r=0;r<n;r++){
+      for(var c=0;c<n;c++){
+        var on=false;
+        if(finder(r,c)){on=finderOn(r,c);}
+        else if((r===7&&c<8)||(c===7&&r<8)||(r===7&&c>=n-8)||(c===n-8&&r<8)||(r===n-8&&c<8)||(c===7&&r>=n-8)){on=false;}
+        else if(r===6||c===6){on=(r+c)%2===0;}
+        else if(r>=n-9&&r<=n-5&&c>=n-9&&c<=n-5){var ar=r-(n-9),ac=c-(n-9);on=ar===0||ar===4||ac===0||ac===4||(ar===2&&ac===2);}
+        else{h^=(r*31+c*17);h=Math.imul(h,16777619);on=((h>>>0)%100)<48;}
+        if(on)rects.push('<rect x="'+c+'" y="'+r+'" width="1" height="1"/>');
+      }
+    }
+    return '<svg viewBox="0 0 '+n+' '+n+'" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><rect width="'+n+'" height="'+n+'" fill="#fff"/><g fill="#111">'+rects.join('')+'</g></svg>';
+  }
+  function buildCryptoGrid(){
+    var g=$('cryptoGrid');if(!g||g.children.length)return;
+    g.innerHTML=CRYPTO_OPTS.map(function(o){
+      return '<button type="button" class="cropt" data-crypto="'+o.id+'">'+
+        '<span class="cropt-ic"><img src="'+o.icon+'" alt="'+o.label+'" width="26" height="26"></span>'+
+        '<span class="cropt-tx"><span class="cropt-top"><span class="cropt-name">'+o.label+'</span>'+(o.tag?'<span class="cropt-tag">'+o.tag+'</span>':'')+'</span><span class="cropt-sub">'+o.sub+'</span></span>'+
+        '<svg class="cropt-arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'+
+      '</button>';
+    }).join('');
+    [].forEach.call(g.querySelectorAll('.cropt'),function(btn){
+      btn.addEventListener('click',function(){
+        var id=btn.getAttribute('data-crypto');
+        selCrypto=CRYPTO_OPTS.filter(function(x){return x.id===id;})[0]||CRYPTO_OPTS[0];
+        useLegacy=false;
+        show('#crypto-pay',true);
+      });
+    });
+  }
+  buildCryptoGrid();
+  function fillCryptoList(){
+    var p=getPlanInfo();
+    $('crPlan').textContent=p.name;$('crDays').textContent=p.days;$('crUsd').textContent=money(p.nw);
+  }
+  function fillCryptoPay(){
+    var p=getPlanInfo(),o=selCrypto,amt=cryptoAmtStr(o,p.nw);
+    var addr=(useLegacy&&o.legacy)?o.legacy:o.segwit;
+    $('crPayIcon').src=o.icon;$('crPayIcon').alt=o.label;
+    $('crPayName').textContent=o.label;
+    $('crPayNet').textContent=(useLegacy&&o.legacy)?'Bitcoin · Legacy network':o.net;
+    $('crPayUsd').textContent='≈ '+money(p.nw)+' USD (10% off)';
+    $('crPayAmt').textContent=amt;
+    $('crAddrLbl').textContent=o.coin==='USDT'?'Polygon Wallet Address':(useLegacy?'Legacy Wallet Address':'Segwit Wallet Address');
+    $('crPayAddr').textContent=addr;
+    $('crQrBox').innerHTML=makeQrSvg(o.id+':'+addr+':'+amt);
+    $('crQrCap').textContent=o.coin==='USDT'?'Scan with Polygon wallet':'Scan with your '+o.coin+' wallet';
+    var legBtn=$('crToggleLegacy');
+    if(o.legacy){
+      legBtn.hidden=false;
+      legBtn.textContent=useLegacy?'Switch back to Segwit address':'Current wallet not supported? Switch to Legacy address';
+    }else{legBtn.hidden=true;}
+    var gb=$('crGuideBox');
+    if(o.isExchange){
+      gb.hidden=false;
+      $('crGuideTitle').textContent='Quick steps for '+o.label;
+      $('crGuideSteps').innerHTML=
+        '<li>Open <b>'+o.label+'</b> and go to <b>Withdraw → Bitcoin (BTC)</b>.</li>'+
+        '<li>Paste the one-time address and send <b>'+amt+'</b> (add any exchange fee on top).</li>'+
+        '<li>Confirm the transfer, then tap <b>I’ve Sent the Payment</b> below.</li>';
+    }else{gb.hidden=true;}
+    $('crNoteText').textContent=o.coin==='USDT'
+      ?'Send USDT on the Polygon network only. Make sure to choose USDT — not USDC — from your wallet, or the transfer will not be credited.'
+      :'Send the exact BTC amount shown. Any exchange or wallet withdrawal fee must be added on top so your subscription activates automatically.';
+    $('crAckWrap').classList.remove('err');$('crPayMsg').textContent='';
+    var left=1799;clearInterval(crTimer);
+    function tick(){var m=Math.floor(left/60),s=left%60;$('crCountdown').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;if(left>0)left--;}
+    tick();crTimer=setInterval(tick,1000);
+  }
+  function copyText(txt,btn,label){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).catch(function(){});}
+    btn.classList.add('ok');var old=btn.textContent;btn.textContent='Copied!';
+    showToast(label+' copied!');
+    setTimeout(function(){btn.classList.remove('ok');btn.textContent=old;},1800);
+  }
+  $('crCopyAmt').addEventListener('click',function(){copyText($('crPayAmt').textContent.split(' ')[0],this,'Amount');});
+  $('crCopyAddr').addEventListener('click',function(){copyText($('crPayAddr').textContent,this,'Wallet address');});
+  $('crToggleLegacy').addEventListener('click',function(){useLegacy=!useLegacy;fillCryptoPay();});
+  $('crAck').addEventListener('change',function(){if(this.checked){$('crAckWrap').classList.remove('err');$('crPayMsg').textContent='';}});
+  $('crSentBtn').addEventListener('click',function(){
+    if(!$('crAck').checked){$('crAckWrap').classList.add('err');$('crPayMsg').textContent='Please confirm the one-time address checkbox before continuing.';return;}
+    show('#crypto-wait',true);
+  });
+  function startCryptoWait(){
+    var p=getPlanInfo(),o=selCrypto,amt=cryptoAmtStr(o,p.nw);
+    $('crWaitMethod').textContent=o.label;$('crWaitAmt').textContent=amt;$('crWaitPlan').textContent=p.name;
+    $('crSt2Txt').textContent='Detecting transfer on the '+o.netShort+' network…';
+    $('crSpin').classList.remove('done');
+    $('crSt2').className='act';$('crSt2').querySelector('.cr-dot').textContent='2';
+    $('crSt3').className='';$('crSt3').querySelector('.cr-dot').textContent='3';
+    $('crCheckBtn').textContent='Check Payment Status';
+    clearCryptoTimers();
+    if(!rm&&location.search.indexOf('static=1')<0){
+      crWaitT1=setTimeout(function(){
+        $('crSt2').className='done';$('crSt2').querySelector('.cr-dot').textContent='✓';
+        $('crSt2Txt').textContent='Transfer detected on the '+o.netShort+' network';
+        $('crSt3').className='act';
+      },2200);
+      crWaitT2=setTimeout(function(){
+        $('crSt3').className='done';$('crSt3').querySelector('.cr-dot').textContent='✓';
+        $('crSpin').classList.add('done');
+        watchFrom='paid';paidWith='Crypto ('+o.label+')';
+        show('#watch',true);
+      },4200);
+    }
+  }
+  $('crCheckBtn').addEventListener('click',function(){
+    clearCryptoTimers();
+    watchFrom='paid';paidWith='Crypto ('+selCrypto.label+')';
+    show('#watch',true);
+  });
+  [].forEach.call(document.querySelectorAll('.xb'),function(b){b.addEventListener('click',function(){
+    if(b.getAttribute('data-pay')==='crypto'){show('#crypto',true);return;}
+    watchFrom='paid';paidWith=b.getAttribute('aria-label').replace('Pay with crypto','crypto');show('#watch',true);
+  });});
   [].forEach.call(document.querySelectorAll('.chgn'),function(b){b.addEventListener('click',function(){
     ts.A.token=null;fullPhone='';if(ts.A.id!==null)try{turnstile.reset(ts.A.id);}catch(e){}
     if(history.state&&history.state.h==='#choose')history.back();else show('',true);});});
@@ -1542,7 +1856,7 @@ footer ul{list-style:none}
     window.scrollTo({top:0,behavior:rm?'auto':'smooth'});if(t==='')setTimeout(function(){ph.focus({preventScroll:true});},rm?0:500);});});
   syncCC();
   // deep links for review: #verify, #email, #done
-  if(location.hash in panes&&location.hash){ph.value='(212) 555-0184';fullPhone='+1 (212) 555-0184';setNum();
+  var qm=location.search.match(/[?&]crypto=([a-z]+)/i);if(qm){var fo=CRYPTO_OPTS.filter(function(x){return x.id===qm[1].toLowerCase();})[0];if(fo)selCrypto=fo;}if(location.hash in panes&&location.hash){if(!pUser.value){pUser.value='alex.rivera';pMail.value='alex@gmail.com';}ph.value='(212) 555-0184';fullPhone='+1 (212) 555-0184';setNum();
     var end=new Date(Date.now()+10*864e5);$('trialEnd').textContent=end.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
     if(location.hash==='#done'){em.value='alex@gmail.com';$('doneMail').textContent='alex@gmail.com';}
     show(location.hash,false);}
