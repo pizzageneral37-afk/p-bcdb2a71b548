@@ -1070,6 +1070,81 @@ footer ul{list-style:none}
 .wapps{margin-top:14px;font-size:14px;color:rgba(255,255,255,.72)}
 .wapps a{color:#fff;font-weight:700}
 @media (max-width:600px){.wrec{padding:4px 16px;margin-top:14px}.wrec .wr{font-size:14px;padding:9px 0}}
+
+/* v4.1 Apple Pay and Google Pay checkout sheets */
+.wl-stage{position:relative;width:100%;max-width:440px;margin:18px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.wl{position:relative;font-variant-numeric:tabular-nums}
+.wl-ap{background:#1c1c1e;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.wl-top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 14px;border-bottom:1px solid rgba(255,255,255,.1)}
+.wl-aplogo{display:inline-flex;align-items:center;gap:4px;font-size:24px;font-weight:500;letter-spacing:-.02em;color:#fff}
+.wl-aplogo svg{width:22px;height:26px;margin-top:-2px}
+.wl-cancel{background:none;border:0;color:#0a84ff;font:inherit;font-size:17px;cursor:pointer;padding:4px 0}
+.wl-sec{padding:14px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.wl-lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(235,235,245,.6);margin-bottom:8px}
+.wl-card{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;color:#fff;font:inherit;text-align:left;padding:0;cursor:pointer}
+.wl-cardart{width:48px;height:32px;border-radius:5px;flex:none;background:linear-gradient(135deg,#3a3a3c,#0b0b0d);border:1px solid rgba(255,255,255,.18);position:relative;display:flex;align-items:center;justify-content:center}
+.wl-cardart svg{width:16px;height:19px}
+.wl-cardart:after{content:'';position:absolute;left:6px;bottom:6px;width:9px;height:7px;border-radius:2px;background:linear-gradient(135deg,#e8c66a,#b8913a)}
+.wl-cardtxt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.wl-cardtxt b{font-size:16px;font-weight:600}
+.wl-cardtxt small{font-size:13px;color:rgba(235,235,245,.62)}
+.wl-chev{color:rgba(235,235,245,.4);flex:none}
+.wl-mrow{display:flex;align-items:center;gap:12px}
+.wl-micon{width:40px;height:40px;border-radius:9px;flex:none;object-fit:cover}
+.wl-mtxt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.wl-mtxt b{font-size:16px;font-weight:600}
+.wl-mtxt small{font-size:13px;color:rgba(235,235,245,.62)}
+.wl-mprice{font-size:16px;font-weight:600}
+.wl-tot{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 20px 6px}
+.wl-tot .l{display:flex;flex-direction:column;gap:2px}
+.wl-tot .l b{font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:rgba(235,235,245,.75)}
+.wl-tot .l small{font-size:12.5px;color:rgba(235,235,245,.55)}
+.wl-tot .v{font-size:26px;font-weight:600;letter-spacing:-.01em}
+.wl-confirm{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 20px 20px}
+.wl-face{width:100%;height:54px;border-radius:12px;border:0;background:#fff;color:#000;font:inherit;font-size:17px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer}
+.wl-face svg{width:24px;height:24px}
+.wl-hint{font-size:13px;color:rgba(235,235,245,.6);text-align:center}
+.wl-gp{background:#fff;color:#202124;font-family:Roboto,'Google Sans',Arial,Helvetica,sans-serif}
+.wl-gp .wl-top{border-bottom:1px solid #e8eaed;padding:16px 20px}
+.wl-gplogo{display:inline-flex;align-items:center;gap:7px;font-size:22px;font-weight:500;color:#5f6368;letter-spacing:-.01em}
+.wl-gplogo svg{width:26px;height:26px}
+.wl-close{width:36px;height:36px;border-radius:50%;border:0;background:none;color:#5f6368;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.wl-close:hover{background:#f1f3f4}
+.wl-gp .wl-mrow{padding:18px 20px;border-bottom:1px solid #e8eaed}
+.wl-gp .wl-mtxt b{font-size:16px;font-weight:500;color:#202124}
+.wl-gp .wl-mtxt small{font-size:13.5px;color:#5f6368}
+.wl-gp .wl-mprice{font-size:22px;font-weight:500;color:#202124}
+.wl-gp .wl-sec{border-bottom:1px solid #e8eaed;padding:0}
+.wl-gcard{display:flex;align-items:center;gap:14px;width:100%;padding:16px 20px;border:0;background:none;font:inherit;text-align:left;color:#202124;cursor:pointer}
+.wl-gcard:hover{background:#f8f9fa}
+.wl-gcardart{width:46px;height:30px;border-radius:4px;flex:none;background:linear-gradient(135deg,#1a73e8,#174ea6);position:relative}
+.wl-gcardart:after{content:'';position:absolute;left:6px;top:7px;width:9px;height:7px;border-radius:2px;background:linear-gradient(135deg,#f3d27a,#c9a24a)}
+.wl-gcardart:before{content:'';position:absolute;left:0;right:0;bottom:7px;height:4px;background:rgba(255,255,255,.25)}
+.wl-gp .wl-cardtxt b{font-size:15px;font-weight:500;color:#202124}
+.wl-gp .wl-cardtxt small{font-size:13px;color:#5f6368}
+.wl-gp .wl-chev{color:#5f6368}
+.wl-contact{padding:14px 20px;border-bottom:1px solid #e8eaed;display:flex;flex-direction:column;gap:3px}
+.wl-contact span{font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#5f6368}
+.wl-contact b{font-size:14.5px;font-weight:400;color:#202124}
+.wl-gpact{padding:18px 20px 8px}
+.wl-paynow{width:100%;height:48px;border-radius:24px;border:0;background:#000;color:#fff;font:inherit;font-size:16px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.wl-paynow:hover{background:#1f1f1f}
+.wl-gpfoot{padding:8px 20px 18px;text-align:center;font-size:12.5px;color:#5f6368;line-height:1.45}
+.wl-proc{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:3;font-size:16px;font-weight:500}
+.wl-stage.busy .wl-proc{display:flex}
+.wl-ap .wl-proc{background:#1c1c1e;color:#fff}
+.wl-gp .wl-proc{background:#fff;color:#202124}
+.wl-spin{width:40px;height:40px;border-radius:50%;border:3px solid rgba(128,128,128,.25);border-top-color:currentColor;animation:crrot .9s linear infinite}
+.wl-proc.ok .wl-spin{display:none}
+.wl-ok{display:none;width:52px;height:52px;border-radius:50%;background:#34a853;align-items:center;justify-content:center}
+.wl-proc.ok .wl-ok{display:flex}
+.wl-back{margin-top:16px;display:flex;justify-content:center}
+@media (max-width:640px){
+  .wl-stage{margin-top:14px;border-radius:18px}
+  .wl-tot .v{font-size:24px}
+}
+.wl{text-align:left;text-shadow:none}
+.wl-mtxt,.wl-cardtxt,.wl-contact,.wl-tot .l{text-align:left}
 </style>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
@@ -1343,6 +1418,69 @@ footer ul{list-style:none}
         </div>
       </div>
     </div>
+    <div class="pstep" data-ps="7" hidden>
+      <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
+      <h2 id="psH7" tabindex="-1">Apple Pay checkout</h2>
+      <p class="psub">Check your order in Apple Pay, then confirm with Face ID or Touch ID.</p>
+      <div class="wl-stage" id="apStage">
+        <div class="wl wl-ap" role="dialog" aria-label="Apple Pay checkout">
+          <div class="wl-top">
+            <span class="wl-aplogo"><svg viewBox="0 0 17 21" fill="#fff" aria-hidden="true"><path d="M13.9 11.1c0-2.2 1.8-3.3 1.9-3.3-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.6.8-3.3.8-.7 0-1.7-.8-2.9-.8C4.9 6.1 3.5 7 2.7 8.3c-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.3 1.1 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.9-1.1-2.9-3.7zM11.6 4.3c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>Pay</span>
+            <button type="button" class="wl-cancel" data-back="pay">Cancel</button>
+          </div>
+          <div class="wl-sec">
+            <span class="wl-lbl">Card</span>
+            <button type="button" class="wl-card" aria-label="Card: Apple Pay, saved in Apple Wallet">
+              <span class="wl-cardart"><svg viewBox="0 0 17 21" fill="#fff" aria-hidden="true"><path d="M13.9 11.1c0-2.2 1.8-3.3 1.9-3.3-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.6.8-3.3.8-.7 0-1.7-.8-2.9-.8C4.9 6.1 3.5 7 2.7 8.3c-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.3 1.1 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.9-1.1-2.9-3.7zM11.6 4.3c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg></span>
+              <span class="wl-cardtxt"><b>Apple Pay</b><small>Card saved in Apple Wallet</small></span>
+              <svg class="wl-chev" width="9" height="15" viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.5l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="wl-sec wl-mrow">
+            <img class="wl-micon" src="img/apple-touch-icon.png" alt="" width="40" height="40">
+            <span class="wl-mtxt"><b>On The Go</b><small id="apPlan">6 months, 180 days</small></span>
+            <span class="wl-mprice" id="apPrice">$80.99</span>
+          </div>
+          <div class="wl-tot"><span class="l"><b>Pay On The Go</b><small>10% off applied</small></span><span class="v" id="apTotal">$80.99</span></div>
+          <div class="wl-confirm">
+            <button type="button" class="wl-face" id="apConfirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1.2M15 9.5v1.2"/><path d="M12 9.5v3.2h-1"/><path d="M9 15.2c1.8 1.3 4.2 1.3 6 0"/></svg>Confirm with Face ID</button>
+            <span class="wl-hint">Double-click the side button, or use Touch ID.</span>
+          </div>
+          <div class="wl-proc" aria-live="polite"><span class="wl-spin"></span><span class="wl-ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="wl-proctxt">Processing payment</span></div>
+        </div>
+      </div>
+      <div class="wl-back"><button type="button" class="lnk back" data-back="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to payment methods</button></div>
+    </div>
+    <div class="pstep" data-ps="8" hidden>
+      <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
+      <h2 id="psH8" tabindex="-1">Google Pay checkout</h2>
+      <p class="psub">Check your order in Google Pay, then tap Pay to complete it.</p>
+      <div class="wl-stage" id="gpStage">
+        <div class="wl wl-gp" role="dialog" aria-label="Google Pay checkout">
+          <div class="wl-top">
+            <span class="wl-gplogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z" fill="#34A853"/><path d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A10.97 10.97 0 0 0 12 1 11 11 0 0 0 2.18 7.06L5.84 9.9C6.71 7.3 9.14 5.38 12 5.38z" fill="#EA4335"/></svg>Pay</span>
+            <button type="button" class="wl-close" data-back="pay" aria-label="Close Google Pay"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
+          <div class="wl-mrow">
+            <img class="wl-micon" src="img/apple-touch-icon.png" alt="" width="40" height="40">
+            <span class="wl-mtxt"><b>On The Go</b><small id="gpPlan">6 months, 180 days, 10% off applied</small></span>
+            <span class="wl-mprice" id="gpPrice">$80.99</span>
+          </div>
+          <div class="wl-sec">
+            <button type="button" class="wl-gcard" aria-label="Payment method: card saved in Google Pay">
+              <span class="wl-gcardart"></span>
+              <span class="wl-cardtxt"><b>Card saved in Google Pay</b><small>Debit or credit card</small></span>
+              <svg class="wl-chev" width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg>
+            </button>
+          </div>
+          <div class="wl-contact"><span>Contact</span><b id="gpContact">alex.rivera, alex@gmail.com</b></div>
+          <div class="wl-gpact"><button type="button" class="wl-paynow" id="gpPay">Pay <span id="gpPayAmt">$80.99</span></button></div>
+          <div class="wl-gpfoot">Your payment is processed securely. Your login details are emailed right after.</div>
+          <div class="wl-proc" aria-live="polite"><span class="wl-spin"></span><span class="wl-ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="wl-proctxt">Processing payment</span></div>
+        </div>
+      </div>
+      <div class="wl-back"><button type="button" class="lnk back" data-back="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to payment methods</button></div>
+    </div>
   </section>
   <section class="flow ps td pane off" id="paneT" aria-labelledby="tdH" aria-hidden="true">
     <ol class="stp tstps" aria-label="Free trial progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="t"><span class="sn">Step 1</span>Verify number</span></li><li class="c" aria-current="step"><span class="k">2</span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class=""><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Start watching</span></li></ol>
@@ -1601,7 +1739,7 @@ footer ul{list-style:none}
   // ===== v3.2 signup flow demo: phone > Turnstile > 4-digit code > email > inbox. No network calls except Cloudflare's Turnstile test widget. =====
   var TS_SITEKEY='1x00000000000000000000AA'; // Cloudflare public TEST key (always passes). Swap for CR's real sitekey in production.
   var $=function(id){return document.getElementById(id);};
-  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#crypto':$('paneP'),'#crypto-pay':$('paneP'),'#crypto-wait':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD')};
+  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#crypto':$('paneP'),'#crypto-pay':$('paneP'),'#crypto-wait':$('paneP'),'#apple-pay':$('paneP'),'#google-pay':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD')};
   var fast=$('fast'),cc=$('cc'),ph=$('phone'),fld=$('fld'),msg=$('fastMsg'),tsrA=$('tsrA'),
       boxes=[].slice.call(document.querySelectorAll('#boxes input')),bw=$('boxes'),vb=$('verify'),oerr=$('oerr'),rs=$('rs'),
       em=$('email'),efld=$('efld'),hint=$('mailHint'),mmsg=$('mailMsg'),consent=$('consent'),mailf=$('mailf'),
@@ -1639,10 +1777,10 @@ footer ul{list-style:none}
     var later=function(f){setTimeout(f,rm?0:420);};
     if(h==='#verify'){clearBoxes();startCd();later(function(){boxes[0].focus({preventScroll:true});});}
     else if(h==='#choose'){later(function(){$('splitH').focus({preventScroll:true});});}
-    else if(h==='#pick'||h==='#details'||h==='#pay'||h==='#crypto'||h==='#crypto-pay'||h==='#crypto-wait'){var sn=h==='#pick'?1:h==='#details'?2:h==='#pay'?3:h==='#crypto'?4:h==='#crypto-pay'?5:6;if(typeof clearCryptoTimers==='function')clearCryptoTimers();
+    else if(h==='#pick'||h==='#details'||h==='#pay'||h==='#crypto'||h==='#crypto-pay'||h==='#crypto-wait'||h==='#apple-pay'||h==='#google-pay'){var sn=h==='#pick'?1:h==='#details'?2:h==='#pay'?3:h==='#crypto'?4:h==='#crypto-pay'?5:h==='#crypto-wait'?6:h==='#apple-pay'?7:8;if(typeof clearCryptoTimers==='function')clearCryptoTimers();
       [].forEach.call(document.querySelectorAll('#paneP .pstep'),function(s){s.hidden=(+s.getAttribute('data-ps')!==sn);});
       if(sn===2){$('pPhone').value=fullPhone;}
-      if(sn===3)fillSummary();if(sn===4)fillCryptoList();if(sn===5)fillCryptoPay();if(sn===6)startCryptoWait();
+      if(sn===3)fillSummary();if(sn===4)fillCryptoList();if(sn===5)fillCryptoPay();if(sn===6)startCryptoWait();if(sn===7||sn===8)fillWallet(sn);
       later(function(){$('psH'+sn).focus({preventScroll:true});});}
     else if(h==='#tdetails'){$('tPhone').value=fullPhone;later(function(){$('tdH').focus({preventScroll:true});});}
     else if(h==='#watch'){$('paneW').classList.toggle('trial',watchFrom==='trial');fillWatch();later(function(){$('watchH').focus({preventScroll:true});});}
@@ -1676,6 +1814,28 @@ footer ul{list-style:none}
     if(!okMail(m)){$('pfMail').classList.add('err');pDetMsg.textContent=m?'Enter a valid email address, like name@example.com.':'Enter your email address.';pMail.focus();return;}
     show('#pay',true);});
   [pUser,pMail].forEach(function(i){i.addEventListener('input',function(){i.closest('.fld').classList.remove('err');pDetMsg.textContent='';});});
+  // --- v4.1 Apple Pay / Google Pay checkout sheets ---
+  var wlBusy=false;
+  function fillWallet(sn){
+    var p=getPlanInfo();
+    ['apStage','gpStage'].forEach(function(id){var st=$(id);st.classList.remove('busy');st.querySelector('.wl-proc').classList.remove('ok');st.querySelector('.wl-proctxt').textContent='Processing payment';});
+    wlBusy=false;
+    $('apPlan').textContent=p.name+', '+p.days;
+    $('apPrice').textContent=money(p.nw);$('apTotal').textContent=money(p.nw);
+    $('gpPlan').textContent=p.name+', '+p.days+', 10% off applied';
+    $('gpPrice').textContent=money(p.nw);$('gpPayAmt').textContent=money(p.nw);
+    var u=pUser.value.trim(),m=pMail.value.trim();
+    $('gpContact').textContent=[u,m].filter(Boolean).join(', ')||'Your account details';
+  }
+  function walletPay(stageId,label){
+    if(wlBusy)return;wlBusy=true;
+    var st=$(stageId),pr=st.querySelector('.wl-proc');
+    st.classList.add('busy');
+    setTimeout(function(){pr.classList.add('ok');pr.querySelector('.wl-proctxt').textContent='Payment approved';},1100);
+    setTimeout(function(){watchFrom='paid';paidWith=label;show('#watch',true);},1900);
+  }
+  $('apConfirm').addEventListener('click',function(){walletPay('apStage','Apple Pay');});
+  $('gpPay').addEventListener('click',function(){walletPay('gpStage','Google Pay');});
   [].forEach.call(document.querySelectorAll('[data-back]'),function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-back');show(t==='choose'?'#choose':'#'+t,true);});});
   // Pay button: preview link to /register. PRODUCTION: create the paid account, apply the real 10% coupon, then show #watch after payment succeeds.
   // v3.7: the 4 express buttons (Apple Pay, Google Pay, Cash App Pay, Crypto) continue to "You're in, start watching" in the preview.
@@ -1819,6 +1979,8 @@ footer ul{list-style:none}
   });
   [].forEach.call(document.querySelectorAll('.xb'),function(b){b.addEventListener('click',function(){
     if(b.getAttribute('data-pay')==='crypto'){show('#crypto',true);return;}
+    if(b.getAttribute('data-pay')==='apple'){show('#apple-pay',true);return;}
+    if(b.getAttribute('data-pay')==='google'){show('#google-pay',true);return;}
     watchFrom='paid';paidWith=b.getAttribute('aria-label').replace('Pay with crypto','crypto');show('#watch',true);
   });});
   [].forEach.call(document.querySelectorAll('.chgn'),function(b){b.addEventListener('click',function(){
