@@ -1145,6 +1145,142 @@ footer ul{list-style:none}
 }
 .wl{text-align:left;text-shadow:none}
 .wl-mtxt,.wl-cardtxt,.wl-contact,.wl-tot .l{text-align:left}
+
+/* v4.2 OTG Web Player (after Start watching) */
+#panePL{position:relative;display:block;width:100%;padding:0;margin:0;max-width:none;text-align:left;text-shadow:none;background:#0b0b0e;color:#fff;min-height:100svh;z-index:2}
+.hero:has(#panePL:not(.off)){background:#0b0b0e}
+.hero:has(#panePL:not(.off))>.nav,.hero:has(#panePL:not(.off))>.wall,.hero:has(#panePL:not(.off))>.shade,.hero:has(#panePL:not(.off))>.glow{visibility:hidden}
+.wp{width:100%;max-width:1320px;margin:0 auto;padding:0 32px 56px}
+.wp-top{display:flex;align-items:center;gap:28px;height:76px;border-bottom:1px solid rgba(255,255,255,.08)}
+.wp-logo{display:flex;align-items:center;flex:none}
+.wp-logo img{height:34px;width:auto;display:block}
+.wp-tabs{display:flex;gap:4px}
+.wp-tab{appearance:none;border:0;background:none;color:rgba(255,255,255,.62);font:inherit;font-size:15.5px;font-weight:600;padding:9px 14px;border-radius:10px;cursor:pointer;position:relative;transition:color .2s,background .2s}
+.wp-tab:hover{color:#fff}
+.wp-tab.on{color:#fff;background:rgba(255,112,51,.14)}
+.wp-tab.on:after{content:'';position:absolute;left:14px;right:14px;bottom:2px;height:2px;border-radius:2px;background:#ff7033}
+.wp-right{margin-left:auto;display:flex;align-items:center;gap:14px}
+.wp-search{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.55)}
+.wp-search input{background:none;border:0;outline:0;color:#fff;font:inherit;font-size:14.5px;width:170px}
+.wp-search input::placeholder{color:rgba(255,255,255,.45)}
+.wp-user{display:flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+.wp-av{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#ff7033,#dd1545);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;text-transform:uppercase;flex:none}
+.wp-utxt{display:flex;flex-direction:column;line-height:1.2}
+.wp-utxt b{font-size:14px;font-weight:700;color:#fff}
+.wp-utxt small{font-size:12px;color:#ffb088;font-weight:600}
+.wp-back{display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.75);font-size:14.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.wp-back:hover{color:#fff}
+.wp-stage{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;margin-top:26px}
+.wp-screen{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.07)}
+.wp-art{position:absolute;inset:0;transition:background .45s}
+.wp-art svg.wp-motif{position:absolute;right:-4%;top:50%;transform:translateY(-54%);width:52%;height:auto;opacity:.22}
+.wp-art:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.82) 100%)}
+.wp-live{position:absolute;top:18px;left:18px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:8px;background:#e5253f;color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em}
+.wp-live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:wpPulse 1.4s infinite}
+.wp-live.vod{background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);letter-spacing:.04em}
+.wp-live.vod i{background:#ff7033;animation:none}
+@keyframes wpPulse{0%,100%{opacity:1}50%{opacity:.35}}
+.wp-paused{position:absolute;inset:0;z-index:2;display:none;align-items:center;justify-content:center}
+.wp-screen.paused .wp-paused{display:flex}
+.wp-paused span{width:84px;height:84px;border-radius:50%;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px)}
+.wp-info{position:absolute;left:22px;right:22px;bottom:74px;z-index:2}
+.wp-info small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffb088;margin-bottom:4px}
+.wp-info h2{font-size:clamp(24px,2.6vw,36px);font-weight:800;line-height:1.1;letter-spacing:-.01em;color:#fff;outline:none}
+.wp-info p{margin-top:6px;font-size:15px;color:rgba(255,255,255,.78)}
+.wp-ctrl{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 18px 14px}
+.wp-prog{position:relative;height:4px;border-radius:3px;background:rgba(255,255,255,.22);margin-bottom:12px;overflow:hidden}
+.wp-prog i{position:absolute;left:0;top:0;bottom:0;width:38%;border-radius:3px;background:#ff7033}
+.wp-prog.live i{width:100%;background:linear-gradient(90deg,#ff7033,#e5253f)}
+.wp-btns{display:flex;align-items:center;gap:6px}
+.wp-cb{appearance:none;border:0;background:none;color:#fff;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.wp-cb:hover{background:rgba(255,255,255,.12)}
+.wp-cb.play{background:#ff7033}
+.wp-cb.play:hover{background:#ff824d}
+.wp-time{font-size:13.5px;color:rgba(255,255,255,.8);margin-left:6px;font-variant-numeric:tabular-nums}
+.wp-vol{width:78px;height:4px;border-radius:3px;background:rgba(255,255,255,.25);position:relative;margin:0 6px}
+.wp-vol i{position:absolute;left:0;top:0;bottom:0;width:72%;border-radius:3px;background:#fff}
+.wp-screen.muted .wp-vol i{width:0}
+.wp-sp{flex:1}
+.wp-side{border-radius:20px;background:#141418;border:1px solid rgba(255,255,255,.07);padding:18px 14px 12px;display:flex;flex-direction:column;min-height:0}
+.wp-side h3{font-size:17px;font-weight:800;padding:0 6px 12px;display:flex;justify-content:space-between;align-items:center}
+.wp-side h3 span{font-size:12.5px;font-weight:600;color:rgba(255,255,255,.5)}
+.wp-list{list-style:none;display:flex;flex-direction:column;gap:4px;overflow:auto}
+.wp-li{width:100%;display:flex;align-items:center;gap:12px;padding:9px 8px;border-radius:12px;border:0;background:none;color:#fff;font:inherit;text-align:left;cursor:pointer}
+.wp-li:hover{background:rgba(255,255,255,.06)}
+.wp-li.on{background:rgba(255,112,51,.14);box-shadow:inset 0 0 0 1px rgba(255,112,51,.45)}
+.wp-thumb{width:46px;height:46px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff;letter-spacing:.02em}
+.wp-ltxt{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+.wp-ltxt b{font-size:14.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wp-ltxt small{font-size:12.5px;color:rgba(255,255,255,.58);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wp-eq{margin-left:auto;display:none;gap:2px;align-items:flex-end;height:14px}
+.wp-li.on .wp-eq{display:flex}
+.wp-eq i{width:3px;background:#ff7033;border-radius:2px;animation:wpEq 1s ease-in-out infinite}
+.wp-eq i:nth-child(1){height:60%}.wp-eq i:nth-child(2){height:100%;animation-delay:.2s}.wp-eq i:nth-child(3){height:40%;animation-delay:.4s}
+@keyframes wpEq{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
+.wp-row{margin-top:34px}
+.wp-row h3{font-size:20px;font-weight:800;margin-bottom:14px;display:flex;align-items:baseline;gap:10px}
+.wp-row h3 span{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.5)}
+.wp-cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.wp-ch{appearance:none;border:1px solid rgba(255,255,255,.08);background:#15151a;border-radius:16px;padding:16px 12px 14px;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .2s,border-color .2s}
+.wp-ch:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.22)}
+.wp-ch.on{border-color:#ff7033;box-shadow:0 0 0 1px #ff7033}
+.wp-ch .wp-thumb{width:58px;height:58px;border-radius:14px;font-size:15px}
+.wp-ch b{font-size:14.5px;font-weight:700;line-height:1.25}
+.wp-ch small{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:-6px}
+.wp-posts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.wp-po{appearance:none;border:0;background:none;padding:0;color:#fff;font:inherit;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:8px}
+.wp-poster{position:relative;aspect-ratio:2/3;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08);transition:transform .2s}
+.wp-po:hover .wp-poster{transform:translateY(-3px)}
+.wp-po.on .wp-poster{box-shadow:0 0 0 2px #ff7033}
+.wp-poster svg{position:absolute;right:-10%;bottom:22%;width:80%;opacity:.25}
+.wp-poster span{position:absolute;left:12px;right:12px;bottom:12px;font-size:17px;font-weight:800;line-height:1.15;letter-spacing:-.01em;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.wp-poster em{position:absolute;top:10px;left:10px;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 7px;border-radius:6px;background:rgba(0,0,0,.45)}
+.wp-po b{font-size:14.5px;font-weight:700}
+.wp-po small{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:-5px}
+.wp-foot{margin-top:40px;font-size:13px;color:rgba(255,255,255,.4);text-align:center}
+@media (max-width:1100px){
+  .wp-stage{grid-template-columns:1fr}
+  .wp-side{display:none}
+  .wp-cards,.wp-posts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .wp{padding:0 16px 40px}
+  .wp-top{flex-wrap:wrap;height:auto;gap:10px 12px;padding:14px 0 10px}
+  .wp-logo img{height:30px}
+  .wp-right{gap:10px}
+  .wp-search{display:none}
+  .wp-user{padding:4px 12px 4px 4px}
+  .wp-av{width:28px;height:28px;font-size:12px}
+  .wp-utxt b{font-size:13px}.wp-utxt small{font-size:11px}
+  .wp-tabs{order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:2px}
+  .wp-tab{font-size:14.5px;padding:8px 12px;white-space:nowrap}
+  .wp-stage{margin-top:16px;gap:16px}
+  .wp-screen{border-radius:16px}
+  .wp-live{top:10px;left:10px;padding:4px 8px;font-size:10.5px}
+  .wp-info{left:14px;right:14px;bottom:54px}
+  .wp-info small{font-size:11px}
+  .wp-info h2{font-size:20px}
+  .wp-info p{font-size:12.5px;margin-top:3px}
+  .wp-ctrl{padding:0 10px 8px}
+  .wp-prog{margin-bottom:6px}
+  .wp-cb{width:34px;height:34px}
+  .wp-vol{display:none}
+  .wp-time{font-size:12px}
+  .wp-paused span{width:60px;height:60px}
+  .wp-row{margin-top:24px}
+  .wp-row h3{font-size:17px;margin-bottom:10px}
+  .wp-cards{display:flex;overflow-x:auto;gap:10px;scrollbar-width:none;padding-bottom:4px;margin:0 -16px;padding-left:16px;padding-right:16px}
+  .wp-ch{flex:0 0 124px;padding:12px 8px}
+  .wp-ch .wp-thumb{width:48px;height:48px}
+  .wp-posts{display:flex;overflow-x:auto;gap:10px;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px}
+  .wp-po{flex:0 0 118px}
+  .wp-poster span{font-size:14.5px;left:10px;right:10px;bottom:10px}
+}
+body:has(#panePL:not(.off))>main,body:has(#panePL:not(.off))>footer{display:none}
+.hero:has(#panePL:not(.off))>.nav{display:none}
+#panePL{min-width:0;max-width:100%}
+.wp{min-width:0}
+.wp-ch[hidden],.wp-po[hidden],.wp-row[hidden]{display:none!important}
 </style>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
@@ -1248,7 +1384,7 @@ footer ul{list-style:none}
         <h2 id="doneH">Check your inbox</h2>
         <p class="to">We sent your username and a link to set your password to <b id="doneMail">alex@example.com</b>.</p>
         <div class="acts">
-          <a class="btn btn-p btn-lg" href="https://onthego.cc/Login">Start watching <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+          <a class="btn btn-p btn-lg" id="doneWatch" href="#player">Start watching <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
         </div>
         <p class="rs" id="mrs" aria-live="polite"></p>
         <p class="more"><button type="button" class="lnk" id="chgMail">Change email</button><a class="lnk" href="https://onthego.cc/">Chat with us 24/7</a></p>
@@ -1499,7 +1635,51 @@ footer ul{list-style:none}
     <span class="wok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
     <h2 id="watchH" tabindex="-1">You&#8217;re in, start watching</h2>
     <p class="psub wsub" id="watchSub">Your account is ready. We emailed your login details, so you can sign in on any device.</p><div class="wrec" id="wrec"><div class="wr wr-o"><span>Order</span><b id="wOrder"></b></div><div class="wr wr-t"><span>Free trial</span><b id="wTrial"></b></div><div class="wr"><span>Username</span><b id="wUser"></b></div><div class="wr"><span>Login sent to</span><b id="wMail"></b></div><div class="wr"><span>Phone</span><b class="pn"></b></div></div>
-    <a class="btn btn-p btn-lg wbtn" id="watchBtn" href="https://onthego.cc/Login"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Start watching</a><p class="wapps">Get the Playberry app: <a href="https://apps.apple.com/us/app/playberry/id1613037091" target="_blank" rel="noopener">App Store</a> or <a href="https://play.google.com/store/apps/details?id=tv.playberry.android" target="_blank" rel="noopener">Google Play</a></p>
+    <a class="btn btn-p btn-lg wbtn" id="watchBtn" href="#player"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Start watching</a><p class="wapps">Get the Playberry app: <a href="https://apps.apple.com/us/app/playberry/id1613037091" target="_blank" rel="noopener">App Store</a> or <a href="https://play.google.com/store/apps/details?id=tv.playberry.android" target="_blank" rel="noopener">Google Play</a></p>
+  </section>
+  <section class="pane off wpane" id="panePL" aria-labelledby="wpTitle" aria-hidden="true">
+    <div class="wp">
+      <div class="wp-top">
+        <a class="wp-logo" href="#" id="wpLogo" aria-label="On The Go web player"><img src="img/logo.svg" alt="On The Go" width="149" height="48"></a>
+        <nav class="wp-tabs" aria-label="Player sections">
+          <button type="button" class="wp-tab on" data-wptab="live">Live TV</button>
+          <button type="button" class="wp-tab" data-wptab="movies">Movies</button>
+          <button type="button" class="wp-tab" data-wptab="series">Series</button>
+          <button type="button" class="wp-tab" data-wptab="sports">Sports</button>
+        </nav>
+        <div class="wp-right">
+          <label class="wp-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="wpSearch" placeholder="Search" aria-label="Search channels and titles"></label>
+          <div class="wp-user"><span class="wp-av" id="wpAv">A</span><span class="wp-utxt"><b id="wpUser">alex.rivera</b><small id="wpPlan">Active, 6 months</small></span></div>
+          <a class="wp-back" href="#" id="wpBack"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to LP</a>
+        </div>
+      </div>
+      <div class="wp-stage">
+        <div class="wp-screen" id="wpScreen">
+          <div class="wp-art" id="wpArt"></div>
+          <span class="wp-live" id="wpLive"><i></i><span id="wpLiveTxt">LIVE</span></span>
+          <div class="wp-paused" aria-hidden="true"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
+          <div class="wp-info"><small id="wpKind">Live TV, News</small><h2 id="wpTitle" tabindex="-1">News 24</h2><p id="wpNow">Now: Evening Headlines</p></div>
+          <div class="wp-ctrl">
+            <div class="wp-prog live" id="wpProg"><i></i></div>
+            <div class="wp-btns">
+              <button type="button" class="wp-cb play" id="wpPlay" aria-label="Pause"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+              <button type="button" class="wp-cb" id="wpMute" aria-label="Mute"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="#fff"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11"/></svg></button>
+              <span class="wp-vol" aria-hidden="true"><i></i></span>
+              <span class="wp-time" id="wpTime">Live</span>
+              <span class="wp-sp"></span>
+              <button type="button" class="wp-cb" id="wpFull" aria-label="Fullscreen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <aside class="wp-side" aria-label="Up next">
+          <h3><span id="wpSideT">Live channels</span><span id="wpSideN">6 channels</span></h3>
+          <ul class="wp-list" id="wpList"></ul>
+        </aside>
+      </div>
+      <div class="wp-row" id="wpRowCh"><h3>Live Channels <span>Pick a channel to start watching</span></h3><div class="wp-cards" id="wpCh"></div></div>
+      <div class="wp-row" id="wpRowPo"><h3 id="wpPoT">Trending Movies &amp; Series <span>Updated today</span></h3><div class="wp-posts" id="wpPo"></div></div>
+      <p class="wp-foot">On The Go web player</p>
+    </div>
   </section>
   </div>
 </header>
@@ -1739,7 +1919,7 @@ footer ul{list-style:none}
   // ===== v3.2 signup flow demo: phone > Turnstile > 4-digit code > email > inbox. No network calls except Cloudflare's Turnstile test widget. =====
   var TS_SITEKEY='1x00000000000000000000AA'; // Cloudflare public TEST key (always passes). Swap for CR's real sitekey in production.
   var $=function(id){return document.getElementById(id);};
-  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#crypto':$('paneP'),'#crypto-pay':$('paneP'),'#crypto-wait':$('paneP'),'#apple-pay':$('paneP'),'#google-pay':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD')};
+  var panes={'':$('paneA'),'#choose':$('paneS'),'#pick':$('paneP'),'#details':$('paneP'),'#pay':$('paneP'),'#crypto':$('paneP'),'#crypto-pay':$('paneP'),'#crypto-wait':$('paneP'),'#apple-pay':$('paneP'),'#google-pay':$('paneP'),'#tdetails':$('paneT'),'#watch':$('paneW'),'#verify':$('paneB'),'#email':$('paneC'),'#done':$('paneD'),'#player':$('panePL')};
   var fast=$('fast'),cc=$('cc'),ph=$('phone'),fld=$('fld'),msg=$('fastMsg'),tsrA=$('tsrA'),
       boxes=[].slice.call(document.querySelectorAll('#boxes input')),bw=$('boxes'),vb=$('verify'),oerr=$('oerr'),rs=$('rs'),
       em=$('email'),efld=$('efld'),hint=$('mailHint'),mmsg=$('mailMsg'),consent=$('consent'),mailf=$('mailf'),
@@ -1783,6 +1963,7 @@ footer ul{list-style:none}
       if(sn===3)fillSummary();if(sn===4)fillCryptoList();if(sn===5)fillCryptoPay();if(sn===6)startCryptoWait();if(sn===7||sn===8)fillWallet(sn);
       later(function(){$('psH'+sn).focus({preventScroll:true});});}
     else if(h==='#tdetails'){$('tPhone').value=fullPhone;later(function(){$('tdH').focus({preventScroll:true});});}
+    else if(h==='#player'){fillPlayer();later(function(){$('wpTitle').focus({preventScroll:true});window.scrollTo(0,0);});}
     else if(h==='#watch'){$('paneW').classList.toggle('trial',watchFrom==='trial');fillWatch();later(function(){$('watchH').focus({preventScroll:true});});}
     else if(h==='#email'){mmsg.textContent='';tsRender('C',$('tsC'),function(tok,err){if(err)mmsg.textContent=err;else if(mailf.classList.contains('wait'))sendMail();});later(function(){em.focus({preventScroll:true});});}
     else if(h==='#done'){startMailCd();}
@@ -2064,6 +2245,83 @@ footer ul{list-style:none}
   document.querySelectorAll('[data-start]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=fullPhone?'#choose':'';if(cur!==t)show(t,true);
     window.scrollTo({top:0,behavior:rm?'auto':'smooth'});if(t==='')setTimeout(function(){ph.focus({preventScroll:true});},rm?0:500);});});
   syncCC();
+  // --- v4.2 OTG Web Player: "Start watching" opens the built-in player (#player) ---
+  var WP_CH=[
+    {id:'news24',name:'News 24',ab:'N24',cat:'live',kind:'Live TV, News',now:'Now: Evening Headlines',g:['#1d3b6e','#0b1730']},
+    {id:'sports',name:'Live Sports HD',ab:'SHD',cat:'sports',kind:'Live TV, Sports',now:'Now: Match Day Live',g:['#1f6b3a','#0a2414']},
+    {id:'action',name:'Action Cinema',ab:'AC',cat:'live',kind:'Live TV, Movies',now:'Now: Midnight Chase',g:['#8a2a1c','#2a0c08']},
+    {id:'docs',name:'Documentary Plus',ab:'D+',cat:'live',kind:'Live TV, Documentary',now:'Now: Wild Horizons',g:['#6b5316','#241c07']},
+    {id:'kids',name:'Kids World',ab:'KW',cat:'live',kind:'Live TV, Kids',now:'Now: The Happy Forest',g:['#5a2a8a','#1c0c2c']},
+    {id:'comedy',name:'Comedy Club',ab:'CC',cat:'live',kind:'Live TV, Comedy',now:'Now: Friday Laughs',g:['#9a3d6b','#2e1020']}
+  ];
+  var WP_PO=[
+    {id:'m1',name:'Midnight Harbor',ab:'',cat:'movies',kind:'Movie, Thriller',now:'2025, 1h 52m',g:['#123a4f','#06141c']},
+    {id:'s1',name:'Northern Lights',ab:'',cat:'series',kind:'Series, Drama',now:'Season 2, Episode 4',g:['#1c4a5e','#2a1d55']},
+    {id:'m2',name:'The Last Signal',ab:'',cat:'movies',kind:'Movie, Sci-Fi',now:'2026, 2h 04m',g:['#3b2a6b','#100b22']},
+    {id:'s2',name:'City After Rain',ab:'',cat:'series',kind:'Series, Crime',now:'Season 1, Episode 1',g:['#2b3a44','#0c1216']},
+    {id:'m3',name:'Paper Skies',ab:'',cat:'movies',kind:'Movie, Adventure',now:'2025, 1h 41m',g:['#a4552a','#34160a']},
+    {id:'s3',name:'Golden Hour',ab:'',cat:'series',kind:'Series, Romance',now:'Season 3, Episode 2',g:['#9a6a1c','#3a1f0a']},
+    {id:'sp1',name:'Match Day Live',ab:'',cat:'sports',kind:'Sports, Live event',now:'Live now, second half',g:['#1f6b3a','#0a2414'],live:true},
+    {id:'sp2',name:'Court Kings',ab:'',cat:'sports',kind:'Sports, Highlights',now:'48 min',g:['#8a4a1c','#2a1408']}
+  ];
+  var wpCur=WP_CH[0],wpTab='live',wpPaused=false,wpMuted=false;
+  function wpGrad(g){return 'radial-gradient(120% 90% at 75% 20%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%),linear-gradient(135deg,'+g[0]+' 0%,'+g[1]+' 100%)';}
+  var WP_MOTIF='<svg class="wp-motif" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+  function wpBuild(){
+    $('wpCh').innerHTML=WP_CH.map(function(c){return '<button type="button" class="wp-ch" data-wp="'+c.id+'"><span class="wp-thumb" style="background:'+wpGrad(c.g)+'">'+c.ab+'</span><b>'+c.name+'</b><small>'+c.kind.replace('Live TV, ','')+'</small></button>';}).join('');
+    $('wpPo').innerHTML=WP_PO.map(function(c){return '<button type="button" class="wp-po" data-wp="'+c.id+'"><span class="wp-poster" style="background:'+wpGrad(c.g)+'">'+WP_MOTIF+'<em>'+(c.cat==='series'?'SERIES':c.cat==='sports'?'SPORTS':'MOVIE')+'</em><span>'+c.name+'</span></span><b>'+c.name+'</b><small>'+c.kind.split(', ')[1]+'</small></button>';}).join('');
+    [].forEach.call(document.querySelectorAll('[data-wp]'),function(b){b.addEventListener('click',function(){wpSelect(b.getAttribute('data-wp'));});});
+  }
+  function wpFind(id){return WP_CH.concat(WP_PO).filter(function(c){return c.id===id;})[0];}
+  function wpSelect(id){var c=wpFind(id);if(!c)return;wpCur=c;wpPaused=false;wpRender();}
+  function wpSideItems(){
+    if(wpTab==='movies')return WP_PO.filter(function(c){return c.cat==='movies';});
+    if(wpTab==='series')return WP_PO.filter(function(c){return c.cat==='series';});
+    if(wpTab==='sports')return WP_CH.filter(function(c){return c.cat==='sports';}).concat(WP_PO.filter(function(c){return c.cat==='sports';}));
+    return WP_CH;
+  }
+  function wpRender(){
+    var c=wpCur,live=WP_CH.indexOf(c)>=0||!!c.live;
+    $('wpArt').style.background=wpGrad(c.g);
+    $('wpArt').innerHTML=WP_MOTIF;
+    $('wpKind').textContent=c.kind;$('wpTitle').textContent=c.name;$('wpNow').textContent=c.now;
+    $('wpLive').classList.toggle('vod',!live);$('wpLiveTxt').textContent=live?'LIVE':(c.cat==='series'?'SERIES':'MOVIE');
+    $('wpProg').classList.toggle('live',live);$('wpTime').textContent=live?'Live':(c.cat==='series'?'18:24 / 47:10':'42:15 / 1:52:00');
+    var sc=$('wpScreen');sc.classList.toggle('paused',wpPaused);
+    $('wpPlay').setAttribute('aria-label',wpPaused?'Play':'Pause');
+    $('wpPlay').innerHTML=wpPaused?'<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>':'<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
+    sc.classList.toggle('muted',wpMuted);$('wpMute').setAttribute('aria-label',wpMuted?'Unmute':'Mute');
+    [].forEach.call(document.querySelectorAll('[data-wp]'),function(b){b.classList.toggle('on',b.getAttribute('data-wp')===c.id);});
+    var items=wpSideItems(),q=($('wpSearch').value||'').trim().toLowerCase();
+    if(q)items=WP_CH.concat(WP_PO).filter(function(x){return x.name.toLowerCase().indexOf(q)>=0;});
+    $('wpSideT').textContent=q?'Search results':{live:'Live channels',movies:'Movies',series:'Series',sports:'Sports'}[wpTab];
+    $('wpSideN').textContent=items.length+(wpTab==='live'&&!q?' channels':' titles');
+    $('wpList').innerHTML=items.length?items.map(function(x){return '<li><button type="button" class="wp-li'+(x.id===c.id?' on':'')+'" data-wpl="'+x.id+'"><span class="wp-thumb" style="background:'+wpGrad(x.g)+'">'+(x.ab||'<svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>')+'</span><span class="wp-ltxt"><b>'+x.name+'</b><small>'+x.now+'</small></span><span class="wp-eq" aria-hidden="true"><i></i><i></i><i></i></span></button></li>';}).join(''):'<li style="padding:10px 8px;color:rgba(255,255,255,.55);font-size:14px">No matches found.</li>';
+    [].forEach.call($('wpList').querySelectorAll('[data-wpl]'),function(b){b.addEventListener('click',function(){wpSelect(b.getAttribute('data-wpl'));});});
+    [].forEach.call(document.querySelectorAll('.wp-tab'),function(t){t.classList.toggle('on',t.getAttribute('data-wptab')===wpTab);});
+    $('wpRowPo').querySelector('h3').firstChild.textContent={live:'Trending Movies & Series',movies:'Trending Movies',series:'Trending Series',sports:'Sports Replays & Highlights'}[wpTab]+' ';
+    [].forEach.call($('wpPo').children,function(b,i){var x=WP_PO[i];b.hidden=!(wpTab==='live'?(x.cat==='movies'||x.cat==='series'):x.cat===wpTab);});
+    [].forEach.call($('wpCh').children,function(b,i){b.hidden=(wpTab==='sports'&&WP_CH[i].cat!=='sports');});
+    $('wpRowCh').hidden=(wpTab==='movies'||wpTab==='series');
+  }
+  function fillPlayer(){
+    var tr=watchFrom==='trial',u=((tr?$('tUser'):pUser).value||'').trim()||'alex.rivera';
+    var r=selPlan||document.querySelector('input[name=plan]:checked');
+    $('wpUser').textContent=u;$('wpAv').textContent=u.charAt(0);
+    $('wpPlan').textContent=tr?'10-day free trial':'Active, '+(r?r.getAttribute('data-name'):'6 months');
+    wpRender();
+  }
+  wpBuild();
+  [].forEach.call(document.querySelectorAll('.wp-tab'),function(t){t.addEventListener('click',function(){wpTab=t.getAttribute('data-wptab');wpRender();});});
+  $('wpSearch').addEventListener('input',wpRender);
+  $('wpPlay').addEventListener('click',function(){wpPaused=!wpPaused;wpRender();});
+  $('wpMute').addEventListener('click',function(){wpMuted=!wpMuted;wpRender();});
+  $('wpFull').addEventListener('click',function(){var s=$('wpScreen');try{if(document.fullscreenElement){document.exitFullscreen();}else if(s.requestFullscreen){s.requestFullscreen();}}catch(e){}});
+  $('watchBtn').addEventListener('click',function(e){e.preventDefault();show('#player',true);});
+  $('watchBtn').setAttribute('href','#player');
+  $('wpBack').addEventListener('click',function(e){e.preventDefault();show('',true);});
+  $('wpLogo').addEventListener('click',function(e){e.preventDefault();});
+  $('doneWatch').addEventListener('click',function(e){e.preventDefault();watchFrom='trial';show('#player',true);});
   // deep links for review: #verify, #email, #done
   var qm=location.search.match(/[?&]crypto=([a-z]+)/i);if(qm){var fo=CRYPTO_OPTS.filter(function(x){return x.id===qm[1].toLowerCase();})[0];if(fo)selCrypto=fo;}if(location.hash in panes&&location.hash){if(!pUser.value){pUser.value='alex.rivera';pMail.value='alex@gmail.com';}ph.value='(212) 555-0184';fullPhone='+1 (212) 555-0184';setNum();
     var end=new Date(Date.now()+10*864e5);$('trialEnd').textContent=end.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
