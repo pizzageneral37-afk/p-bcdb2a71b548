@@ -671,6 +671,55 @@ body.inflow .mcta{display:none}
 .cr-ack{margin-top:12px;display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);cursor:pointer;font-size:13px;line-height:1.38;color:rgba(255,255,255,.88)}
 .cr-ack input{width:18px;height:18px;margin:1px 0 0;accent-color:#ff5a13;flex:none;cursor:pointer}
 .cr-ack.err{border-color:#f87171;background:rgba(239,68,68,.12)}
+/* v4.0 crypto text polish: larger address, prominent amount, clean labels, tighter copy */
+.pstep[data-ps="4"] .psub,.pstep[data-ps="5"] .psub,.pstep[data-ps="6"] .psub{color:rgba(255,255,255,.8);line-height:1.45}
+.cr-bar-l{font-size:15px;color:rgba(255,255,255,.78);gap:8px 12px}
+.cr-bar-l b{font-size:16px}
+.cr-pill{font-size:12.5px;padding:4px 10px}
+.cr-bar-r{font-size:22px;font-variant-numeric:tabular-nums}
+.cropt{padding:14px 16px}
+.cropt-name{font-size:16px}
+.cropt-sub{font-size:13px;color:rgba(255,255,255,.74);line-height:1.35}
+.cropt-tag{font-size:10.5px}
+.cr-card{padding:22px}
+.cr-who-name{font-size:18px}
+.cr-who-net{font-size:13px;margin-top:3px}
+.cr-timer{font-size:13.5px;padding:7px 12px}
+.cr-body{margin-top:18px;gap:20px}
+.cr-qr-cap{font-size:13px;font-weight:600;color:rgba(255,255,255,.76)}
+.cr-fields{gap:14px}
+.cr-field{padding:14px 16px}
+.cr-flbl{font-size:11.5px;letter-spacing:.07em;color:rgba(255,255,255,.7);margin-bottom:9px;gap:10px}
+.cr-flbl>span:first-child{white-space:nowrap}
+.cr-fusd{font-size:13px;font-weight:700;color:#86efac;white-space:nowrap}
+.cr-frow{gap:16px}
+.cr-val{font-family:inherit;font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1.2;font-variant-numeric:tabular-nums;display:inline-flex;align-items:baseline;gap:7px}
+.cr-val .u{font-size:15px;font-weight:700;color:rgba(255,255,255,.72);letter-spacing:.01em}
+.cr-val.addr{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;display:block;flex:1 1 auto;min-width:0;font-size:15px;font-weight:600;letter-spacing:.025em;line-height:1.5;color:#fff;word-break:break-all;overflow-wrap:anywhere}
+.cr-copy{padding:8px 14px;border-radius:9px;font-size:13px;min-width:62px;justify-content:center}
+.cr-abr{display:none}
+@media (max-width:640px){.cr-abr{display:inline}}
+.cr-legacy{margin-top:10px;font-size:13px;line-height:1.4}
+.cr-guide{padding:14px 16px}
+.cr-guide h4{font-size:14px;margin-bottom:9px}
+.cr-guide ol{font-size:13.5px;color:rgba(255,255,255,.84);line-height:1.5;gap:6px}
+.cr-note{padding:13px 15px;gap:10px;font-size:13.5px;line-height:1.5;color:#fde68a}
+.cr-note b{color:#fff3c4;font-weight:800}
+.cr-note svg{margin-top:2px}
+.cr-ack{padding:12px 14px;gap:11px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.9)}
+.cr-steps li{font-size:14px;line-height:1.4}
+.cr-wsum{font-size:13.5px;padding:11px 14px;gap:8px 16px}
+.cr-whelp{font-size:13.5px}
+@media (max-width:640px){
+  .cr-card{padding:16px 14px}
+  .cr-field{padding:13px 14px}
+  .cr-val{font-size:21px}
+  .cr-val.addr{font-size:14.5px;letter-spacing:.02em}
+  .cr-frow{gap:12px}
+  .cr-flbl{margin-bottom:8px}
+  .cr-copy{padding:7px 12px}
+  .cropt-name{font-size:15.5px}
+}
 /* Step 6: Crypto Waiting / Confirming */
 .cr-wait{width:100%;max-width:560px;margin:16px auto 0;padding:24px 22px;border-radius:18px;background:linear-gradient(180deg,rgba(36,20,14,.94) 0%,rgba(22,12,9,.96) 100%);border:1px solid rgba(255,156,102,.24);box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);text-align:center;backdrop-filter:blur(12px)}
 .cr-spin{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:rgba(255,90,19,.15);border:2px solid rgba(255,112,51,.35);display:flex;align-items:center;justify-content:center;position:relative}
@@ -1218,7 +1267,7 @@ footer ul{list-style:none}
     <div class="pstep" data-ps="5" hidden>
       <ol class="stp" aria-label="Activation progress"><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 1</span>Pick your plan</span></li><li class="d"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="t"><span class="sn">Step 2</span>Your details</span></li><li class="c" aria-current="step"><span class="k">3</span><span class="t"><span class="sn">Step 3</span>Pay, 10% off</span></li></ol>
       <h2 id="psH5" tabindex="-1">Send your crypto payment</h2>
-      <p class="psub">Scan the QR code or copy the one-time address below to complete your order.</p>
+      <p class="psub">Scan the QR code or copy the one-time address below.</p>
       <div class="cr-card">
         <div class="cr-head">
           <div class="cr-who">
@@ -1237,17 +1286,16 @@ footer ul{list-style:none}
           </div>
           <div class="cr-fields">
             <div class="cr-field">
-              <div class="cr-flbl"><span>Amount to be sent</span><span class="cr-fusd" id="crPayUsd">≈ $80.99 USD (10% off)</span></div>
+              <div class="cr-flbl"><span>Amount to send</span><span class="cr-fusd" id="crPayUsd">≈ $80.99 USD (10% off)</span></div>
               <div class="cr-frow">
-                <span class="cr-val" id="crPayAmt">0.00084365 BTC</span>
+                <span class="cr-val" id="crPayAmt">0.00084365<span class="u">BTC</span></span>
                 <button type="button" class="cr-copy" id="crCopyAmt">Copy</button>
               </div>
             </div>
             <div class="cr-field">
-              <div class="cr-flbl"><span id="crAddrLbl">Segwit Wallet Address</span></div>
+              <div class="cr-flbl"><span id="crAddrLbl">Bitcoin wallet address</span><button type="button" class="cr-copy" id="crCopyAddr">Copy</button></div>
               <div class="cr-frow">
                 <span class="cr-val addr" id="crPayAddr">bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a</span>
-                <button type="button" class="cr-copy" id="crCopyAddr">Copy</button>
               </div>
               <button type="button" class="cr-legacy" id="crToggleLegacy">Current wallet not supported? Switch to Legacy address</button>
             </div>
@@ -1259,11 +1307,11 @@ footer ul{list-style:none}
         </div>
         <div class="cr-note" id="crNoteBox">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          <span id="crNoteText">Send the exact BTC amount shown. Any exchange or wallet withdrawal fee must be added on top so your subscription activates automatically.</span>
+          <span id="crNoteText">Send the <b>exact BTC amount</b> shown. Add any exchange or wallet fee on top so your subscription activates automatically.</span>
         </div>
         <label class="cr-ack" id="crAckWrap">
           <input type="checkbox" id="crAck" checked>
-          <span>Acknowledge and confirm crypto is on the way. I understand this address is one-time only and cannot be reused.</span>
+          <span>I’ve sent the exact amount and understand this address is for one-time use only.</span>
         </label>
         <p class="msg" id="crPayMsg" role="alert"></p>
       </div>
@@ -1637,18 +1685,19 @@ footer ul{list-style:none}
   
   // --- v3.9 OTG Crypto flow (7 real OTG options from live onthego.cc /pay) ---
   var CRYPTO_OPTS=[
-    {id:'btc',label:'BTC',sub:'Bitcoin · Direct wallet',tag:'Direct',icon:'img/pay/btc.png',coin:'BTC',net:'Bitcoin · Segwit network',netShort:'Bitcoin',isExchange:false,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
-    {id:'usdt',label:'USDT (Polygon)',sub:'Polygon network · Stablecoin',tag:'Direct',icon:'img/pay/usdt.png',coin:'USDT',net:'Polygon network · USDT only',netShort:'Polygon',isExchange:false,segwit:'0x71C9e4F2A8b6D3E1059c2B4f8A3d6E91C0b4F2a7',legacy:''},
-    {id:'bitget',label:'Bitget',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/bitget.png',coin:'BTC',net:'Bitcoin · Segwit via Bitget',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
-    {id:'cryptocom',label:'Crypto.com',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/cryptocom.png',coin:'BTC',net:'Bitcoin · Segwit via Crypto.com',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
-    {id:'binance',label:'Binance',sub:'Exchange · Send BTC',tag:'',icon:'img/pay/binance.png',coin:'BTC',net:'Bitcoin · Segwit via Binance',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
-    {id:'bitbuy',label:'BITBUY',sub:'Canada · Send BTC',tag:'',icon:'img/pay/bitbuy.png',coin:'BTC',net:'Bitcoin · Segwit via BITBUY',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
-    {id:'coinsmart',label:'Coin Smart',sub:'Canada · Send BTC',tag:'',icon:'img/pay/coinsmart.png',coin:'BTC',net:'Bitcoin · Segwit via Coin Smart',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'}
+    {id:'btc',label:'BTC',sub:'Bitcoin, direct wallet',tag:'Direct',icon:'img/pay/btc.png',coin:'BTC',net:'Bitcoin network',netShort:'Bitcoin',isExchange:false,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'usdt',label:'USDT (Polygon)',sub:'USDT on the Polygon network',tag:'Direct',icon:'img/pay/usdt.png',coin:'USDT',net:'Polygon network, USDT only',netShort:'Polygon',isExchange:false,segwit:'0x71C9e4F2A8b6D3E1059c2B4f8A3d6E91C0b4F2a7',legacy:''},
+    {id:'bitget',label:'Bitget',sub:'Exchange, send BTC',tag:'',icon:'img/pay/bitget.png',coin:'BTC',net:'Bitcoin network, via Bitget',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'cryptocom',label:'Crypto.com',sub:'Exchange, send BTC',tag:'',icon:'img/pay/cryptocom.png',coin:'BTC',net:'Bitcoin network, via Crypto.com',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'binance',label:'Binance',sub:'Exchange, send BTC',tag:'',icon:'img/pay/binance.png',coin:'BTC',net:'Bitcoin network, via Binance',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'bitbuy',label:'BITBUY',sub:'Canada, send BTC',tag:'',icon:'img/pay/bitbuy.png',coin:'BTC',net:'Bitcoin network, via BITBUY',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'},
+    {id:'coinsmart',label:'Coin Smart',sub:'Canada, send BTC',tag:'',icon:'img/pay/coinsmart.png',coin:'BTC',net:'Bitcoin network, via Coin Smart',netShort:'Bitcoin',isExchange:true,segwit:'bc1q8k7m4v2n9x5r3t6y8p0w4z2c7f9h5j3l8q6s2a',legacy:'1A8k7M4v2N9x5R3t6Y8p0W4z2C7f9H5j3L'}
   ];
   var selCrypto=CRYPTO_OPTS[0],useLegacy=false,crTimer=null,crWaitT1=null,crWaitT2=null;
   function clearCryptoTimers(){clearInterval(crTimer);clearTimeout(crWaitT1);clearTimeout(crWaitT2);}
   function getPlanInfo(){var r=selPlan||document.querySelector('.pc input:checked');return {name:r.getAttribute('data-name'),days:r.getAttribute('data-days'),price:+r.getAttribute('data-price'),nw:+r.getAttribute('data-new')};}
   function cryptoAmtStr(opt,usd){if(opt.coin==='USDT')return usd.toFixed(2)+' USDT';return (usd/96000).toFixed(8)+' BTC';}
+  function cryptoAmtHtml(opt,usd){var a=cryptoAmtStr(opt,usd).split(' ');return a[0]+'<span class="u">'+a[1]+'</span>';}
   function makeQrSvg(seed){
     var n=25,h=2166136261;
     for(var i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619);}
@@ -1699,13 +1748,13 @@ footer ul{list-style:none}
     var addr=(useLegacy&&o.legacy)?o.legacy:o.segwit;
     $('crPayIcon').src=o.icon;$('crPayIcon').alt=o.label;
     $('crPayName').textContent=o.label;
-    $('crPayNet').textContent=(useLegacy&&o.legacy)?'Bitcoin · Legacy network':o.net;
+    $('crPayNet').textContent=(useLegacy&&o.legacy)?'Bitcoin, Legacy address':o.net;
     $('crPayUsd').textContent='≈ '+money(p.nw)+' USD (10% off)';
-    $('crPayAmt').textContent=amt;
-    $('crAddrLbl').textContent=o.coin==='USDT'?'Polygon Wallet Address':(useLegacy?'Legacy Wallet Address':'Segwit Wallet Address');
-    $('crPayAddr').textContent=addr;
+    $('crPayAmt').innerHTML=cryptoAmtHtml(o,p.nw);
+    $('crAddrLbl').textContent=o.coin==='USDT'?'Polygon wallet address':(useLegacy?'Bitcoin legacy address':'Bitcoin wallet address');
+    $('crPayAddr').innerHTML=addr.length>36?addr.slice(0,Math.ceil(addr.length/2))+'<br class="cr-abr">'+addr.slice(Math.ceil(addr.length/2)):addr;
     $('crQrBox').innerHTML=makeQrSvg(o.id+':'+addr+':'+amt);
-    $('crQrCap').textContent=o.coin==='USDT'?'Scan with Polygon wallet':'Scan with your '+o.coin+' wallet';
+    $('crQrCap').textContent=o.coin==='USDT'?'Scan with your Polygon wallet':'Scan with your Bitcoin wallet';
     var legBtn=$('crToggleLegacy');
     if(o.legacy){
       legBtn.hidden=false;
@@ -1716,13 +1765,13 @@ footer ul{list-style:none}
       gb.hidden=false;
       $('crGuideTitle').textContent='Quick steps for '+o.label;
       $('crGuideSteps').innerHTML=
-        '<li>Open <b>'+o.label+'</b> and go to <b>Withdraw → Bitcoin (BTC)</b>.</li>'+
+        '<li>Open <b>'+o.label+'</b> and go to <b>Withdraw, then Bitcoin (BTC)</b>.</li>'+
         '<li>Paste the one-time address and send <b>'+amt+'</b> (add any exchange fee on top).</li>'+
         '<li>Confirm the transfer, then tap <b>I’ve Sent the Payment</b> below.</li>';
     }else{gb.hidden=true;}
-    $('crNoteText').textContent=o.coin==='USDT'
-      ?'Send USDT on the Polygon network only. Make sure to choose USDT — not USDC — from your wallet, or the transfer will not be credited.'
-      :'Send the exact BTC amount shown. Any exchange or wallet withdrawal fee must be added on top so your subscription activates automatically.';
+    $('crNoteText').innerHTML=o.coin==='USDT'
+      ?'Send <b>USDT on the Polygon network only</b> (not USDC). Sending another token or network will not be credited.'
+      :'Send the <b>exact BTC amount</b> shown. Add any exchange or wallet fee on top so your subscription activates automatically.';
     $('crAckWrap').classList.remove('err');$('crPayMsg').textContent='';
     var left=1799;clearInterval(crTimer);
     function tick(){var m=Math.floor(left/60),s=left%60;$('crCountdown').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;if(left>0)left--;}
@@ -1734,8 +1783,8 @@ footer ul{list-style:none}
     showToast(label+' copied!');
     setTimeout(function(){btn.classList.remove('ok');btn.textContent=old;},1800);
   }
-  $('crCopyAmt').addEventListener('click',function(){copyText($('crPayAmt').textContent.split(' ')[0],this,'Amount');});
-  $('crCopyAddr').addEventListener('click',function(){copyText($('crPayAddr').textContent,this,'Wallet address');});
+  $('crCopyAmt').addEventListener('click',function(){copyText($('crPayAmt').firstChild.textContent.trim(),this,'Amount');});
+  $('crCopyAddr').addEventListener('click',function(){copyText($('crPayAddr').textContent.replace(/\s+/g,''),this,'Wallet address');});
   $('crToggleLegacy').addEventListener('click',function(){useLegacy=!useLegacy;fillCryptoPay();});
   $('crAck').addEventListener('change',function(){if(this.checked){$('crAckWrap').classList.remove('err');$('crPayMsg').textContent='';}});
   $('crSentBtn').addEventListener('click',function(){
